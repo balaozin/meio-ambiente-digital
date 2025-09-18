@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Implementar e Cultivar a Vida Terrestre com Tecnologia Digital</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(-45deg, #e8f5e9, #c8e6c9, #a5d6a7, #81c784);
+      background-size: 400% 400%;
+      animation: gradientMove 15s ease infinite;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background-color: #2e7d32;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav button {
+      background-color: #66bb6a;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      color: white;
+      cursor: pointer;
+      font-size: 1em;
+      border-radius: 5px;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    nav button:hover {
+      background-color: #43a047;
+      transform: scale(1.05);
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    section {
+      background-color: #ffffffdd;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    section img {
+      display: block;       /* centraliza horizontalmente */
+      margin: 20px auto;    /* centraliza e adiciona espaçamento */
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: scale(0.95);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+
+    section.show img {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    section h2 {
+      color: #2e7d32;
+      margin-bottom: 15px;
+    }
+
+    section h3 {
+      color: #388e3c;
+      margin-top: 15px;
+      margin-bottom: 8px;
+    }
+
+    section p {
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+
+    footer {
+      background-color: #2e7d32;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 500px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #ffffffcc;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    form input, form textarea, form button {
+      padding: 10px;
+      font-size: 1em;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    form button {
+      background-color: #2e7d32;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    form button:hover {
+      background-color: #1b5e20;
+    }
+
+    .hidden { display: none; }
+
+    @media(max-width: 600px) {
+      nav button { width: 100%; margin: 5px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Implementar e Cultivar a Vida Terrestre com Tecnologia Digital</h1>
+    <nav>
+      <button onclick="showSection('reciclagem')">Reciclagem</button>
+      <button onclick="showSection('agua')">Preservação da Água</button>
+      <button onclick="showSection('tecnologia')">Tecnologia e Meio Ambiente</button>
+      <button onclick="showSection('beneficios')">Benefícios e Desafios</button>
+      <button onclick="showSection('oficinas')">Seções e Oficinas</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="reciclagem" class="show">
+      <h2>Reciclagem</h2>
+      <p>A reciclagem é um dos pilares da economia circular, reduzindo a necessidade de extração de matérias-primas e diminuindo impactos ambientais. (Fonte: <em>ABRELPE, Panorama de Resíduos Sólidos no Brasil, 2022</em>)</p>
+      <p>O Brasil gera mais de 80 milhões de toneladas de resíduos sólidos por ano, mas recicla menos de 4% (ABRELPE, 2022). Esse índice precisa ser ampliado para atender às metas da Agenda 2030 da ONU.</p>
+      <p>A reciclagem também gera renda para cooperativas e promove inclusão social, sendo reconhecida pelo IBGE como atividade em expansão desde 2010.</p>
+      <img src="preservacao.png" alt="Contraste entre degradação e preservação ambiental">
+    </section>
+
+    <section id="agua" class="hidden">
+      <h2>Preservação da Água</h2>
+      <p>Apenas 2,5% da água do planeta é doce, e grande parte está inacessível em geleiras e aquíferos profundos (FAO, 2021). O uso sustentável desse recurso é crítico.</p>
+      <p>Segundo a Agência Nacional de Águas (ANA), mais de 35% da água tratada é perdida em sistemas urbanos. Preservar mananciais e reduzir desperdícios é essencial.</p>
+      <p>Educação ambiental tem sido considerada pela UNESCO como uma das principais ferramentas para preservar recursos hídricos.</p>
+      <img src="plantio.png" alt="Preservação da água e cuidado com a natureza">
+    </section>
+
+    <section id="tecnologia" class="hidden">
+      <h2>Tecnologia e Meio Ambiente</h2>
+      <p>Satélites e sistemas de sensoriamento remoto permitem monitorar desmatamento e mudanças climáticas em tempo real (INPE, 2022).</p>
+      <p>Drones e IoT são utilizados na agricultura de precisão, otimizando o uso de água e fertilizantes e reduzindo desperdícios em até 30% (FAO, 2020).</p>
+      <p>Plataformas digitais também ampliam a educação ambiental e conectam projetos de preservação globalmente (ONU Meio Ambiente, 2021).</p>
+      <img src="tecnologia.png" alt="Tecnologia aliada à preservação ambiental">
+    </section>
+
+    <section id="beneficios" class="hidden">
+      <h2>Benefícios e Desafios da Preservação</h2>
+      <p>Segundo o IPCC (Painel Intergovernamental de Mudanças Climáticas, 2022), preservar ecossistemas reduz emissões de gases de efeito estufa e mitiga impactos climáticos.</p>
+      <p>Práticas sustentáveis aumentam a produtividade agrícola em até 20% em solos conservados (FAO, 2021).</p>
+      <p>Desafios incluem custos de transição e resistência política, mas políticas públicas eficazes podem gerar retornos ambientais e econômicos significativos.</p>
+      <img src="reciclagem.png" alt="Ações sustentáveis e reciclagem">
+    </section>
+
+    <section id="oficinas" class="hidden">
+      <h2>Seções e Oficinas</h2>
+      <p>Em São José dos Campos, a preservação ambiental pode ser fortalecida por meio de ações comunitárias que unem educação, espiritualidade e prática. Oficinas e seções temáticas são ferramentas poderosas para engajar a população.</p>
+      
+      <h3>Oficinas educativas</h3>
+      <p>Escolas públicas podem sediar oficinas sobre reciclagem, hortas urbanas, compostagem e uso consciente da água. Professores podem integrar essas oficinas aos conteúdos de ciências e geografia, promovendo aprendizado técnico e ambiental.</p>
+      
+      <h3>Brincadeiras ecológicas</h3>
+      <p>Jogos como “Caça ao Tesouro Sustentável”, “Corrida da Reciclagem” e “Quiz do Meio Ambiente” ajudam a ensinar de forma lúdica. As crianças aprendem sobre separação de resíduos, biodiversidade e economia de água.</p>
+      
+      <h3>Trabalhos de ciências</h3>
+      <p>Alunos podem criar maquetes de cidades sustentáveis, fazer análises da água de nascentes locais ou montar painéis sobre espécies da fauna e flora da região.</p>
+      
+      <h3>Seções temáticas</h3>
+      <p>Praças, bibliotecas e centros culturais podem abrigar exposições sobre mudanças climáticas, biodiversidade e consumo consciente. Rodas de conversa e painéis interativos estimulam o diálogo entre gerações.</p>
+      
+      <h3>Grupos religiosos</h3>
+      <p>Igrejas, centros espíritas e templos podem organizar mutirões de limpeza, plantio de árvores e campanhas de conscientização, promovendo valores como cuidado com a criação e solidariedade.</p>
+      
+      <h3>Exemplo prático</h3>
+      <p>A criação de uma “Semana Verde”, com programação integrada entre escolas, ONGs e comunidades religiosas, pode gerar impacto duradouro e inspirar novos projetos. (Fonte: Plano Municipal de Educação Ambiental, 2023)</p>
+      
+      <img src="planeta-verde.png" alt="Seções e oficinas ecológicas em São José dos Campos">
+    </section>
+
+    <section id="formulario">
+      <h2>Entre em Contato</h2>
+      <form>
+        <input type="text" placeholder="Seu nome" required>
+        <input type="email" placeholder="Seu e-mail" required>
+        <textarea rows="5" placeholder="Sua mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Implementar e Cultivar a Vida Terrestre com Tecnologia Digital</p>
+    <p><strong>Contato:</strong> marceloalunouninter.@gmail.com | Tel: 4002-8922</p>
+    <p>Referências: ABRELPE (2022), ANA (2021), IBGE (2019), FAO (2020-2021), ONU (2021), IPCC (2022), INPE (2022).</p>
+  </footer>
+
+  <script>
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll('main section');
+      sections.forEach(sec => {
+        sec.classList.add('hidden');
+        sec.classList.remove('show');
+      });
+      const target = document.getElementById(sectionId);
+      target.classList.remove('hidden');
+      setTimeout(() => {
+        target.classList.add('show');
+      }, 50);
+    }
+  </script>
+</body>
+</html>
+
+
+
